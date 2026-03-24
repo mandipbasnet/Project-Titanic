@@ -45,8 +45,6 @@ This project predicts whether a passenger survived the 1912 Titanic disaster usi
 ```
 titanic-ml/
 │
-├── train.csv               # Training dataset
-├── test.csv                # Test dataset
 ├── titanic.ipynb           # Main Jupyter Notebook
 └── README.md               # Project documentation
 ```
